@@ -1018,15 +1018,17 @@
   .fleet-carousel.is-jumping .fleet-card > a{transition:none}
   .fleet-card a{display:block;position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--card)}
   .fleet-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-  .fleet-card a::after{
-    content:'';position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(0deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 32%, rgba(0,0,0,0) 62%);
-  }
   .fleet-card a:hover img, .fleet-card a:focus-visible img{transform:scale(1.06)}
   .fleet-card a:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
-  .fleet-card-body{position:absolute;left:24px;right:24px;bottom:20px;z-index:1;display:flex;flex-direction:column;gap:6px}
+  /* Voile sombre en haut, derrière le texte, transparent dès le milieu : le bas de la photo et le véhicule restent nets */
+  .fleet-card a::after{
+    content:'';position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.5) 28%, rgba(0,0,0,0) 50%);
+  }
+  /* Nom et ligne véhicule en haut à gauche, en blanc avec une légère ombre pour rester lisibles sur la façade */
+  .fleet-card-body{position:absolute;left:24px;right:24px;top:20px;z-index:1;display:flex;flex-direction:column;gap:6px;text-shadow:0 1px 3px rgba(0,0,0,0.6)}
   .fleet-card-name{font-family:var(--font-title);font-weight:500;font-size:24px;line-height:1.2;color:var(--white)}
-  .fleet-card-meta{font-size:12px;letter-spacing:0.04em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fleet-card-meta{font-size:12px;letter-spacing:0.04em;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
   /* Flèches : sur les côtés (ordinateur), sous les cartes (mobile) */
   .fleet-carousel-btn{
@@ -1047,7 +1049,7 @@
   /* Mobile : 1,2 carte, pour montrer qu'il y a une suite ; flèches sous le carrousel */
   @media(max-width:600px){
     .fleet-carousel{--fleet-gap:14px;--fleet-full:1;--fleet-peek:0.1}
-    .fleet-card-body{left:18px;right:18px;bottom:16px}
+    .fleet-card-body{left:18px;right:18px;top:16px}
     .fleet-card-name{font-size:21px}
     .fleet-card-meta{font-size:11.5px}
     .fleet-carousel-nav{display:flex;justify-content:center;gap:14px;margin-top:22px}

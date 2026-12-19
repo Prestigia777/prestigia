@@ -128,6 +128,28 @@ module.exports = {
       'Comfortabele lederen zetels aan boord van een Prestigia-autocar voor grote groepen',
       'Comfortable leather seats aboard a Prestigia coach for large groups',
       'Bequeme Ledersitze an Bord eines Prestigia-Reisebusses für große Gruppen'),
+    // ----- Carrousel flotte : photos Prestigia devant le Berlaymont (19/12/2026) -----
+    'Mercedes EQE noire devant le Berlaymont à Bruxelles — Berline Prestigia': L(
+      'Zwarte Mercedes EQE voor het Berlaymontgebouw in Brussel — Sedan van Prestigia',
+      'Black Mercedes EQE in front of the Berlaymont building in Brussels — Prestigia Sedan',
+      'Schwarzer Mercedes EQE vor dem Berlaymont-Gebäude in Brüssel — Limousine von Prestigia'),
+    'Mercedes EQE · 1-3 pers.': L('Mercedes EQE · 1-3 pers.', 'Mercedes EQE · 1-3 pax', 'Mercedes EQE · 1-3 Pers.'),
+    'Mercedes Classe S noire devant le Berlaymont à Bruxelles — First Class Prestigia': L(
+      'Zwarte Mercedes S-Klasse voor het Berlaymontgebouw in Brussel — First Class van Prestigia',
+      'Black Mercedes S-Class in front of the Berlaymont building in Brussels — Prestigia First Class',
+      'Schwarze Mercedes S-Klasse vor dem Berlaymont-Gebäude in Brüssel — First Class von Prestigia'),
+    'Mercedes Classe V noire devant le Berlaymont à Bruxelles — Van Prestigia': L(
+      'Zwarte Mercedes V-Klasse voor het Berlaymontgebouw in Brussel — Van van Prestigia',
+      'Black Mercedes V-Class in front of the Berlaymont building in Brussels — Prestigia Van',
+      'Schwarze Mercedes V-Klasse vor dem Berlaymont-Gebäude in Brüssel — Van von Prestigia'),
+    'Mercedes Sprinter noir devant le Berlaymont à Bruxelles — Minibus Prestigia': L(
+      'Zwarte Mercedes Sprinter voor het Berlaymontgebouw in Brussel — Minibus van Prestigia',
+      'Black Mercedes Sprinter in front of the Berlaymont building in Brussels — Prestigia Minibus',
+      'Schwarzer Mercedes Sprinter vor dem Berlaymont-Gebäude in Brüssel — Minibus von Prestigia'),
+    'Autocar Setra noir devant le Berlaymont à Bruxelles — Autocar Prestigia': L(
+      'Zwarte Setra-autocar voor het Berlaymontgebouw in Brussel — Autocar van Prestigia',
+      'Black Setra coach in front of the Berlaymont building in Brussels — Prestigia Coach',
+      'Schwarzer Setra-Reisebus vor dem Berlaymont-Gebäude in Brüssel — Reisebus von Prestigia'),
     'Mercedes Classe E · 1-3 pers.': L('Mercedes E-Klasse · 1-3 pers.', 'Mercedes E-Class · 1-3 pax', 'Mercedes E-Klasse · 1-3 Pers.'),
     'Mercedes Classe S · 1-3 pers.': L('Mercedes S-Klasse · 1-3 pers.', 'Mercedes S-Class · 1-3 pax', 'Mercedes S-Klasse · 1-3 Pers.'),
     'Mercedes Classe V · 1-7 pers.': L('Mercedes V-Klasse · 1-7 pers.', 'Mercedes V-Class · 1-7 pax', 'Mercedes V-Klasse · 1-7 Pers.'),

@@ -1,6 +1,27 @@
 /* flotte.html */
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
+  // ----- Photos Prestigia devant le Berlaymont (19/12/2026) -----
+  'Mercedes EQE noire devant le Berlaymont à Bruxelles — véhicule Business de la flotte Prestigia': L(
+    'Zwarte Mercedes EQE voor het Berlaymontgebouw in Brussel — Business-wagen van de Prestigia-vloot',
+    'Black Mercedes EQE in front of the Berlaymont building in Brussels — Business vehicle in the Prestigia fleet',
+    'Schwarzer Mercedes EQE vor dem Berlaymont-Gebäude in Brüssel — Business-Fahrzeug der Prestigia-Flotte'),
+  'Mercedes Classe S noire devant le Berlaymont à Bruxelles — véhicule First de la flotte Prestigia': L(
+    'Zwarte Mercedes S-Klasse voor het Berlaymontgebouw in Brussel — First-wagen van de Prestigia-vloot',
+    'Black Mercedes S-Class in front of the Berlaymont building in Brussels — First vehicle in the Prestigia fleet',
+    'Schwarze Mercedes S-Klasse vor dem Berlaymont-Gebäude in Brüssel — First-Fahrzeug der Prestigia-Flotte'),
+  'Mercedes Classe V noire devant le Berlaymont à Bruxelles — véhicule Van de la flotte Prestigia': L(
+    'Zwarte Mercedes V-Klasse voor het Berlaymontgebouw in Brussel — Van van de Prestigia-vloot',
+    'Black Mercedes V-Class in front of the Berlaymont building in Brussels — Van in the Prestigia fleet',
+    'Schwarze Mercedes V-Klasse vor dem Berlaymont-Gebäude in Brüssel — Van der Prestigia-Flotte'),
+  'Mercedes Sprinter noir devant le Berlaymont à Bruxelles — minibus de la flotte Prestigia': L(
+    'Zwarte Mercedes Sprinter voor het Berlaymontgebouw in Brussel — minibus van de Prestigia-vloot',
+    'Black Mercedes Sprinter in front of the Berlaymont building in Brussels — minibus in the Prestigia fleet',
+    'Schwarzer Mercedes Sprinter vor dem Berlaymont-Gebäude in Brüssel — Minibus der Prestigia-Flotte'),
+  'Autocar Setra noir devant le Berlaymont à Bruxelles — autocar de la flotte Prestigia': L(
+    'Zwarte Setra-autocar voor het Berlaymontgebouw in Brussel — autocar van de Prestigia-vloot',
+    'Black Setra coach in front of the Berlaymont building in Brussels — coach in the Prestigia fleet',
+    'Schwarzer Setra-Reisebus vor dem Berlaymont-Gebäude in Brüssel — Reisebus der Prestigia-Flotte'),
   // ----- Textes Google raccourcis (22/11/2026) -----
   'La flotte Prestigia : berlines de luxe, vans premium et véhicules de représentation, entretenus avec soin pour vos trajets à Bruxelles et en Europe.': L('De vloot van Prestigia: luxesedans, premium vans en representatieve wagens, zorgvuldig onderhouden voor uw ritten in Brussel en Europa.', 'The Prestigia fleet: luxury saloons, premium vans and executive vehicles, carefully maintained for your journeys in Brussels and across Europe.', 'Die Prestigia-Flotte: Luxuslimousinen, Premium-Vans und Repräsentationsfahrzeuge, sorgfältig gepflegt für Ihre Fahrten in Brüssel und Europa.'),
   'Flotte de véhicules premium | Chauffeur privé PRESTIGIA': L('Vloot van premium wagens | Privéchauffeur PRESTIGIA', 'Premium Vehicle Fleet | Private Chauffeur PRESTIGIA', 'Premium-Fahrzeugflotte | Privatchauffeur PRESTIGIA'),

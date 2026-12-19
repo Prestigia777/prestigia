@@ -281,9 +281,8 @@
 
 /* ---------- Notre flotte (carrousel) ---------- */
 .showroom .fleet-card a{border-radius:var(--radius-lg)}
-.showroom .fleet-card img{filter:contrast(1.1) brightness(0.85) saturate(0.85)}
 .showroom .fleet-card-name{font-family:var(--font-title);font-weight:400;color:#FFFFFF}
-.showroom .fleet-card-meta{color:#D9D9D9}
+.showroom .fleet-card-meta{color:#FFFFFF}
 .showroom .fleet-carousel-btn{
   background:#FFFFFF;border:1px solid var(--line);color:var(--text);
   box-shadow:0 6px 18px rgba(0,0,0,0.08);
