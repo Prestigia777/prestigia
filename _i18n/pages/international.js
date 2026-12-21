@@ -2,6 +2,7 @@
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Globe terrestre entouré des lettres « Worldwide » — trajets internationaux avec chauffeur privé': L('Wereldbol omringd door de letters « Worldwide » — internationale ritten met privéchauffeur', 'Globe surrounded by the letters “Worldwide” — international journeys with a private chauffeur', 'Globus, umgeben von den Buchstaben „Worldwide“ — internationale Fahrten mit Privatchauffeur'),
   'Vieille ville européenne à l\'heure bleue, avec ses toits, ses clochers et sa forteresse illuminée — trajets internationaux avec chauffeur privé': L('Europese oude stad bij het blauwe uur, met daken, torens en een verlichte vesting — internationale ritten met privéchauffeur', 'Historic European old town at blue hour, with rooftops, spires and an illuminated fortress — international journeys with a private chauffeur', 'Europäische Altstadt zur blauen Stunde, mit Dächern, Kirchtürmen und beleuchteter Festung — internationale Fahrten mit Privatchauffeur'),
   'Transferts privés de Bruxelles vers la France, les Pays-Bas, l\'Allemagne, le Luxembourg et le Royaume-Uni : plus de 15 pays desservis en Europe.': L('Privétransfers vanuit Brussel naar Frankrijk, Nederland, Duitsland, Luxemburg en het Verenigd Koninkrijk: meer dan 15 landen in Europa.', 'Private transfers from Brussels to France, the Netherlands, Germany, Luxembourg and the UK: more than 15 countries served across Europe.', 'Privattransfers ab Brüssel nach Frankreich, in die Niederlande, nach Deutschland, Luxemburg und Großbritannien: über 15 Länder in Europa.'),
   'Trajets Internationaux | Chauffeur privé PRESTIGIA': L('Internationale ritten | Privéchauffeur PRESTIGIA', 'International Transfers | Private Chauffeur PRESTIGIA', 'Internationale Fahrten | Privatchauffeur PRESTIGIA'),
@@ -54,6 +55,7 @@ module.exports = { seg: {
   'Plus de 15 pays desservis en Europe': L('Meer dan 15 landen in Europa', 'More than 15 countries served in Europe', 'Über 15 Länder in Europa'),
   'Trajet direct, sans correspondance': L('Rechtstreekse rit, zonder overstap', 'Direct journey, no connections', 'Direkte Fahrt, ohne Umsteigen'),
   'Discrétion et ponctualité garanties': L('Gegarandeerde discretie en stiptheid', 'Guaranteed discretion and punctuality', 'Garantierte Diskretion und Pünktlichkeit'),
+  'Jet privé sur le tarmac au coucher du soleil — voyages internationaux haut de gamme': L('Privéjet op het tarmac bij zonsondergang — luxe internationale reizen', 'Private jet on the tarmac at sunset — premium international travel', 'Privatjet auf dem Rollfeld bei Sonnenuntergang — hochwertige internationale Reisen'),
   'Vue urbaine de Luxembourg, destination internationale desservie par Prestigia': L('Stadsbeeld van Luxemburg, internationale bestemming van Prestigia', 'Cityscape of Luxembourg, an international destination served by Prestigia', 'Stadtansicht von Luxemburg, einem internationalen Ziel von Prestigia'),
   'Pays desservis': L('Landen', 'Countries served', 'Länder'),
   'Sur mesure': L('Op maat', 'Bespoke', 'Maßgeschneidert')

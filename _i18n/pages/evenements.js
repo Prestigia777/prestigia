@@ -50,6 +50,7 @@ module.exports = { seg: {
   'Couple élégant en tenue de soirée dansant, fond noir': L('Elegant koppel in avondkledij dat danst, zwarte achtergrond', 'Elegant couple in evening dress dancing, black background', 'Elegantes Paar in Abendgarderobe beim Tanzen, schwarzer Hintergrund'),
   'Galas prestige': L('Prestigieuze gala\'s', 'Prestige galas', 'Exklusive Galas'),
   'Red Cross Ball · Soirées caritatives': L('Red Cross Ball · Liefdadigheidsavonden', 'Red Cross Ball · Charity evenings', 'Red Cross Ball · Benefizabende'),
+  'Chalets de marché de Noël décorés de guirlandes lumineuses à la tombée de la nuit': L('Kerstmarktkraampjes met lichtslingers bij valavond', 'Christmas market chalets decorated with string lights at nightfall', 'Weihnachtsmarktbuden mit Lichterketten bei Einbruch der Dunkelheit'),
   'Ambiance de marché de Noël illuminé la nuit': L('Sfeer van een verlichte kerstmarkt bij nacht', 'Illuminated Christmas market atmosphere at night', 'Stimmung eines beleuchteten Weihnachtsmarkts bei Nacht'),
   'Marchés de Noël': L('Kerstmarkten', 'Christmas markets', 'Weihnachtsmärkte'),
   'Bruxelles · Bruges · Liège &amp; +': L('Brussel · Brugge · Luik &amp; meer', 'Brussels · Bruges · Liège &amp; more', 'Brüssel · Brügge · Lüttich &amp; mehr'),

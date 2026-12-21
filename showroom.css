@@ -1144,12 +1144,31 @@
    depuis un pont, cadrée sur les voies et l'horizon (plaques floutées). */
 .showroom .page-hero-media[src*="ville-a-ville-autoroute-campagne"]{object-position:center 55%}
 
-/* En-tête de la page Trajets internationaux (21/12/2026) : vieille ville européenne
-   à l'heure bleue, cadrée sur les toits, les clochers et les lumières. */
-.showroom .page-hero-media[src*="international-ville-heure-bleue"]{object-position:center 50%}
+/* En-tête de la page Trajets internationaux (21/12/2026) : globe « Worldwide », dézoomé
+   à gauche (62 % de la largeur, bord droit en fondu) sur un fond fait de la même photo floutée. */
+.showroom .page-hero-media[src*="international-globe"]{
+  left:0;width:62%;object-fit:cover;object-position:center 42%;
+  -webkit-mask-image:linear-gradient(90deg,#000 0,#000 70%,transparent 100%);
+  mask-image:linear-gradient(90deg,#000 0,#000 70%,transparent 100%);
+}
+.showroom .page-hero:has(.page-hero-media[src*="international-globe"])::before{
+  content:"";position:absolute;inset:-40px;z-index:0;
+  background:url("images/international-globe.webp") right center/cover no-repeat;
+  filter:blur(24px) brightness(0.8);
+}
+@media(max-width:680px){.showroom .page-hero-media[src*="international-globe"]{width:100%;-webkit-mask-image:none;mask-image:none;object-position:22% 40%}}
 
 /* Photo du client d'affaires à l'arrière du véhicule (21/12/2026) : photo verticale,
    cadrée sur le visage et les documents. */
 .showroom img[src*="interieur-client-affaires"]{object-position:center 35%}
 .showroom .page-hero-media[src*="interieur-client-affaires"]{object-position:center 22%}
 .showroom img[src*="interieur-client-affaires-carte"]{object-position:center 40%}
+
+/* Bande « Un véhicule pour chaque besoin » (21/12/2026) : photos de la flotte devant
+   le Berlaymont (format 4:3). Les cartes prennent le même format que les photos pour
+   montrer chaque véhicule en entier ; dégradé limité au bas de la carte. */
+.showroom .fleet-marquee-card:has(img[src*="images/flotte-"]){flex:0 0 440px;height:330px}
+.showroom .fleet-marquee-card img[src*="images/flotte-"]{filter:contrast(1.05) brightness(0.95) saturate(0.95)}
+.showroom .fleet-marquee-card:hover img[src*="images/flotte-"]{filter:contrast(1.05) brightness(0.8)}
+.showroom .fleet-marquee-card:has(img[src*="images/flotte-"]) .fleet-marquee-content{background:linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 22%, rgba(0,0,0,0) 40%)}
+@media(max-width:680px){.showroom .fleet-marquee-card:has(img[src*="images/flotte-"]){flex:0 0 300px;height:225px}}

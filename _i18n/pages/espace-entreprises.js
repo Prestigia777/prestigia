@@ -6,6 +6,7 @@ module.exports = {
   ],
   seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Gratte-ciel d\'un grand quartier d\'affaires au coucher du soleil — Prestigia, partenaire mobilité des entreprises': L('Wolkenkrabbers van een grote zakenwijk bij zonsondergang — Prestigia, mobiliteitspartner van bedrijven', 'Skyscrapers of a major business district at sunset — Prestigia, the mobility partner for companies', 'Wolkenkratzer eines großen Geschäftsviertels bei Sonnenuntergang — Prestigia, Mobilitätspartner für Unternehmen'),
   'Prestigia gère les déplacements de vos invités, salariés et dirigeants à Bruxelles et en Europe : tout sur facture, suivi en temps réel, transparence.': L('Prestigia regelt de verplaatsingen van uw gasten, medewerkers en leidinggevenden in Brussel en Europa: op factuur, realtime opvolging, transparant.', 'Prestigia handles travel for your guests, staff and executives in Brussels and across Europe: everything invoiced, real-time tracking, full transparency.', 'Prestigia organisiert die Fahrten Ihrer Gäste, Mitarbeiter und Führungskräfte in Brüssel und Europa: per Rechnung, Echtzeit-Updates, transparent.'),
     'Espace Entreprises | Chauffeur privé PRESTIGIA': L('Voor bedrijven | Privéchauffeur PRESTIGIA', 'Corporate Clients | Private Chauffeur PRESTIGIA', 'Geschäftskunden | Privatchauffeur PRESTIGIA'),
     'Prestigia gère les déplacements de vos invités, salariés, dirigeants et responsables, à Bruxelles et en Europe : tout sur facture, suivi en temps réel et transparence totale.': L(
