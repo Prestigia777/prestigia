@@ -13,6 +13,7 @@ module.exports = { seg: {
     'Privétransfers voor de grote sport-, cultuur- en prestige-evenementen in België en Europa.',
     'Private transfers for major sporting, cultural and prestige events in Belgium and Europe.',
     'Privattransfers zu großen Sport-, Kultur- und Prestige-Veranstaltungen in Belgien und Europa.'),
+  'Salle d\'opéra aux balcons dorés et fauteuils rouges, avec son public — chauffeur privé Prestigia pour tous vos événements': L('Operazaal met vergulde balkons en rode zetels, met publiek — privéchauffeur van Prestigia voor al uw evenementen', 'Opera house with gilded balconies and red seats, with its audience — Prestigia private chauffeur for all your events', 'Opernsaal mit vergoldeten Rängen und roten Sitzen, mit Publikum — Privatchauffeur von Prestigia für all Ihre Veranstaltungen'),
   'Circuit de course sinueux vu du ciel, entouré de verdure — Grand Prix de Belgique': L('Bochtig racecircuit vanuit de lucht, omringd door groen — Grote Prijs van België', 'Winding race circuit seen from above, surrounded by greenery — Belgian Grand Prix', 'Kurvenreiche Rennstrecke aus der Luft, umgeben von Grün — Großer Preis von Belgien'),
   'Sport, salons, art, festivals, concerts, galas et marchés de Noël — Prestigia vous accompagne vers les rendez-vous les plus prestigieux de Belgique et d\'Europe, avec un transfert privé pensé pour l\'occasion.': L(
     'Sport, beurzen, kunst, festivals, concerten, gala\'s en kerstmarkten — Prestigia brengt u naar de meest prestigieuze evenementen in België en Europa, met een privétransfer op maat van de gelegenheid.',
@@ -33,6 +34,7 @@ module.exports = { seg: {
   'Réserver votre transfert événement': L('Reserveer uw evenemententransfer', 'Book your event transfer', 'Buchen Sie Ihren Event-Transfer'),
   'Explorez par catégorie': L('Verken per categorie', 'Explore by category', 'Nach Kategorie entdecken'),
   'Toutes les catégories d\'événements': L('Alle evenementencategorieën', 'All event categories', 'Alle Veranstaltungskategorien'),
+  'Traînées de lumière sur le circuit de Spa-Francorchamps la nuit — événements sportifs belges': L('Lichtsporen op het circuit van Spa-Francorchamps bij nacht — Belgische sportevenementen', 'Light trails on the Spa-Francorchamps circuit at night — Belgian sporting events', 'Lichtspuren auf der Rennstrecke von Spa-Francorchamps bei Nacht — belgische Sportveranstaltungen'),
   'Route de campagne bordée d\'arbres — classiques cyclistes et événements sportifs belges': L('Landweg met bomen — wielerklassiekers en Belgische sportevenementen', 'Tree-lined country road — cycling classics and Belgian sporting events', 'Baumgesäumte Landstraße — Radsport-Klassiker und belgische Sportveranstaltungen'),
   'Sport': L('Sport', 'Sport', 'Sport'),
   'F1 Spa · Cyclisme · Champions League': L('F1 Spa · Wielrennen · Champions League', 'F1 Spa · Cycling · Champions League', 'F1 Spa · Radsport · Champions League'),

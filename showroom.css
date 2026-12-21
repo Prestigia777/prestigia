@@ -1106,3 +1106,50 @@
 .showroom .hero-search-shortcut .hero-search-ico{background:var(--accent-gradient);color:#FFFFFF}
 .showroom .hero-search-shortcut + .hero-search-option:not(.hero-search-shortcut){margin-top:6px;position:relative}
 .showroom .hero-search-shortcut + .hero-search-option:not(.hero-search-shortcut)::before{content:"";position:absolute;left:14px;right:14px;top:-4px;border-top:1px solid var(--line)}
+
+/* Affiche du Brussels Motor Show (21/12/2026) : image large avec du texte,
+   affichée en entier (pas recadrée) sur un fond de la même couleur. */
+.showroom img[src*="evenement-brussels-motor-show"]{object-fit:contain;object-position:center 30%;background:#0f0f17}
+
+/* En-tête de la page Événements (21/12/2026) : salle d'opéra aux balcons dorés
+   et fauteuils rouges, avec son public (photo recadrée sans visage reconnaissable). */
+.showroom .page-hero-media[src*="evenements-hero-public"]{object-position:center 50%}
+
+/* En-tête de la page Sport (21/12/2026) : photo verticale du circuit de Spa,
+   cadrée sur les tribunes et le virage du Raidillon. */
+.showroom .page-hero-media[src*="evenement-sport-spa-grand-prix"]{object-position:center 38%}
+
+/* Texte détaillé placé sous l'en-tête (page Sport, 21/12/2026) : l'en-tête garde
+   une seule phrase, le paragraphe complet reste sur la page pour le référencement. */
+.showroom .page-intro{padding-bottom:0}
+.showroom .page-intro-text{max-width:760px;margin:0 auto;text-align:center;font-size:17px;line-height:1.75;color:var(--muted-2);text-wrap:pretty}
+@media(max-width:680px){.showroom .page-intro-text{font-size:16px;text-align:left}}
+
+/* En-tête de la page Chauffeur privé (21/12/2026) : sur ordinateur, la photo est montrée
+   dézoomée (70 % de la largeur, bords en fondu) sur un fond fait de la même photo floutée ; hauteur du bandeau
+   inchangée. Sur téléphone, elle remplit le cadre, décalée vers la cliente et le chauffeur. */
+.showroom .page-hero-media[src*="chauffeur-prive-portiere"]{
+  left:15%;width:70%;object-fit:cover;object-position:center 32%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);
+}
+.showroom .page-hero:has(.page-hero-media[src*="chauffeur-prive-portiere"])::before{
+  content:"";position:absolute;inset:-40px;z-index:0;
+  background:url("images/chauffeur-prive-portiere.webp") center/cover no-repeat;
+  filter:blur(28px) brightness(0.8);
+}
+@media(max-width:680px){.showroom .page-hero-media[src*="chauffeur-prive-portiere"]{left:0;width:100%;-webkit-mask-image:none;mask-image:none;object-position:64% 30%}}
+
+/* En-tête de la page Voyages ville à ville (21/12/2026) : autoroute en plein jour vue
+   depuis un pont, cadrée sur les voies et l'horizon (plaques floutées). */
+.showroom .page-hero-media[src*="ville-a-ville-autoroute-campagne"]{object-position:center 55%}
+
+/* En-tête de la page Trajets internationaux (21/12/2026) : vieille ville européenne
+   à l'heure bleue, cadrée sur les toits, les clochers et les lumières. */
+.showroom .page-hero-media[src*="international-ville-heure-bleue"]{object-position:center 50%}
+
+/* Photo du client d'affaires à l'arrière du véhicule (21/12/2026) : photo verticale,
+   cadrée sur le visage et les documents. */
+.showroom img[src*="interieur-client-affaires"]{object-position:center 35%}
+.showroom .page-hero-media[src*="interieur-client-affaires"]{object-position:center 22%}
+.showroom img[src*="interieur-client-affaires-carte"]{object-position:center 40%}

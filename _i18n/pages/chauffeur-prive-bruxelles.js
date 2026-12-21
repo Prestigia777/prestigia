@@ -45,6 +45,7 @@ module.exports = { seg: {
   'Sport, galas, festivals': L('Sport, gala\'s, festivals', 'Sport, galas, festivals', 'Sport, Galas, Festivals'),
   'Londres, l\'une des destinations internationales desservies par Prestigia': L('Londen, een van de internationale bestemmingen van Prestigia', 'London, one of the international destinations served by Prestigia', 'London, eines der internationalen Ziele von Prestigia'),
   '+15 pays desservis': L('15+ landen bediend', '15+ countries served', 'Über 15 Länder'),
+  'Chauffeur privé Prestigia ouvrant la portière d\'une berline noire à une cliente': L('Privéchauffeur van Prestigia opent het portier van een zwarte sedan voor een klante', 'Prestigia private chauffeur opening the door of a black sedan for a client', 'Privatchauffeur von Prestigia öffnet einer Kundin die Tür einer schwarzen Limousine'),
   'Intérieur soigné d\'un véhicule Prestigia pour un client entreprise': L('Verzorgd interieur van een Prestigia-wagen voor een zakelijke klant', 'Immaculate interior of a Prestigia vehicle for a corporate client', 'Gepflegter Innenraum eines Prestigia-Fahrzeugs für einen Geschäftskunden'),
   'Comptes &amp; facturation': L('Accounts &amp; facturatie', 'Accounts &amp; invoicing', 'Kundenkonten &amp; Rechnungen'),
   'Un même standard, partout': L('Overal dezelfde standaard', 'The same standard, everywhere', 'Überall derselbe Standard'),

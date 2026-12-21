@@ -69,8 +69,8 @@
       location: 'Bruxelles Expo',
       periodLabel: 'Janvier',
       date: '2027-01-09',
-      img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200,fit=crop/AR01jOEGPpI5k0KP/img_0041-FEbpsAIbC3OQOXvq.jpeg',
-      imgHome: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,fit=crop/AR01jOEGPpI5k0KP/img_0041-FEbpsAIbC3OQOXvq.jpeg',
+      img: 'images/evenement-brussels-motor-show.jpg',
+      imgHome: 'images/evenement-brussels-motor-show.jpg',
       alt: 'Chauffeur privé Prestigia pour le Brussels Motor Show à Bruxelles',
       altHome: 'Chauffeur privé Prestigia pour le Brussels Motor Show à Bruxelles',
       paragraph: 'Le plus grand salon automobile de Belgique réunit les dernières nouveautés sous un même toit. Prestigia vous dépose directement à l\'entrée de Bruxelles Expo, sans recherche de parking.'
