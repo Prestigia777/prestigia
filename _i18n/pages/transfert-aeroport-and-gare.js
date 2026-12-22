@@ -2,6 +2,7 @@
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Aéroports et gares de Belgique : un chauffeur vous attend à l\'arrivée.': L('Luchthavens en stations in België: een chauffeur wacht op u bij aankomst.', 'Airports and stations in Belgium: a chauffeur is waiting for you on arrival.', 'Flughäfen und Bahnhöfe in Belgien: Ein Chauffeur erwartet Sie bei der Ankunft.'),
   'Transferts privés vers les aéroports de Zaventem, Charleroi et Liège et les gares belges : suivi de vol, accueil personnalisé, prix fixe garanti.': L('Privétransfers naar de luchthavens van Zaventem, Charleroi en Luik en de Belgische stations: vluchtopvolging, persoonlijk onthaal, vaste prijs.', 'Private transfers to Brussels, Charleroi and Liège airports and Belgian train stations: flight tracking, personal welcome, guaranteed fixed price.', 'Privattransfers zu den Flughäfen Zaventem, Charleroi und Lüttich und zu Belgiens Bahnhöfen: Flugverfolgung, persönlicher Empfang, Festpreis.'),
   'Transfert Aéroport &amp; Gare | Chauffeur privé PRESTIGIA': L('Luchthaven- &amp; stationstransfer | Privéchauffeur PRESTIGIA', 'Airport &amp; Train Station Transfers | PRESTIGIA', 'Flughafen- &amp; Bahnhofstransfer | Privatchauffeur PRESTIGIA'),
   'Transferts privés vers les aéroports belges (Zaventem, Charleroi, Liège) et les gares belges — suivi de vol en temps réel, accueil personnalisé, prix fixe garanti.': L(

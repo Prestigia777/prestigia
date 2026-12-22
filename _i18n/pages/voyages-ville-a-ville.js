@@ -1,6 +1,7 @@
 /* voyages-ville-a-ville.html */
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
+  'Ville à ville, en direct et porte à porte, sans correspondance.': L('Van stad tot stad, rechtstreeks en van deur tot deur, zonder overstap.', 'City to city, direct and door to door, with no connections.', 'Von Stadt zu Stadt, direkt und von Tür zu Tür, ohne Umsteigen.'),
   'Autoroute à plusieurs voies en plein jour, vue depuis un pont, filant vers l\'horizon — trajet ville à ville avec chauffeur privé': L('Snelweg met meerdere rijstroken bij daglicht, gezien vanaf een brug, richting de horizon — rit van stad naar stad met privéchauffeur', 'Multi-lane motorway in daylight, seen from a bridge, stretching to the horizon — city-to-city journey with a private chauffeur', 'Mehrspurige Autobahn bei Tageslicht, von einer Brücke aus gesehen, bis zum Horizont — Fahrt von Stadt zu Stadt mit Privatchauffeur'),
   'Voyages Ville à Ville | Chauffeur privé PRESTIGIA': L('Van stad tot stad | Privéchauffeur PRESTIGIA', 'City-to-City Transfers | Private Chauffeur PRESTIGIA', 'Von Stadt zu Stadt | Privatchauffeur PRESTIGIA'),
   'Trajets privés de ville à ville en Belgique et en Europe — porte à porte, tarif fixe, confort et discrétion, avec chauffeur Prestigia.': L(

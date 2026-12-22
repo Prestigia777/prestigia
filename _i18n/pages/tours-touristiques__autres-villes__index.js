@@ -3,6 +3,7 @@ const L = (nl, en, de) => ({ nl, en, de });
 const K = (s) => ({ nl: s, en: s, de: s });
 module.exports = { seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Citadelles, grottes et villes thermales : la Belgique au-delà des grandes villes, avec chauffeur.': L('Citadellen, grotten en kuurplaatsen: België buiten de grote steden, met chauffeur.', 'Citadels, caves and spa towns: Belgium beyond the big cities, with a chauffeur.', 'Zitadellen, Grotten und Kurorte: Belgien abseits der großen Städte, mit Chauffeur.'),
   'Autres villes de Belgique | Chauffeur privé PRESTIGIA': L('Andere Belgische steden | Privéchauffeur PRESTIGIA', 'Other Belgian Cities | Private Chauffeur PRESTIGIA', 'Weitere Städte in Belgien | Privatchauffeur PRESTIGIA'),
   'Autres attractions touristiques de Belgique | Chauffeur privé PRESTIGIA': L('Andere bezienswaardigheden in België | Privéchauffeur PRESTIGIA', 'More Sightseeing in Belgium | Private Chauffeur PRESTIGIA', 'Weitere Sehenswürdigkeiten in Belgien | Privatchauffeur PRESTIGIA'),
   'Chauffeur privé pour visiter Dinant, Namur, Durbuy, les Grottes de Han, Waterloo, Tournai, Mons, Louvain et Spa. Tours sur-mesure avec Prestigia.': L(

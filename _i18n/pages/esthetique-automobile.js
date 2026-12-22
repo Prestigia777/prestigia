@@ -2,6 +2,7 @@
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Esthétique, protection et entretien par nos partenaires : nous nous occupons de tout.': L('Esthetiek, bescherming en onderhoud door onze partners: wij regelen alles.', 'Detailing, protection and servicing by our partners: we take care of everything.', 'Aufbereitung, Schutz und Wartung durch unsere Partner: Wir kümmern uns um alles.'),
   'Esthétique automobile, PPF, covering, entretien et contrôle technique partout en Belgique, réalisés par nos partenaires, avec enlèvement à domicile.': L('Autoverzorging, PPF, wrapping, onderhoud en technische keuring in heel België, uitgevoerd door onze partners, met ophaling aan huis.', 'Car detailing, PPF, wrapping, servicing and MOT inspection across Belgium, carried out by our partners, with home pick-up and delivery.', 'Fahrzeugaufbereitung, Lackschutz, Folierung, Wartung und TÜV in ganz Belgien, durch unsere Partner, mit Abholung und Rückgabe zu Hause.'),
   'Esthétique &amp; Services Automobiles | PRESTIGIA': L('Autoverzorging &amp; autodiensten | PRESTIGIA', 'Car Detailing &amp; Vehicle Services | PRESTIGIA', 'Fahrzeugaufbereitung &amp; -service | PRESTIGIA'),
   'Esthétique automobile, protection PPF, covering, entretien mécanique et passage au contrôle technique partout en Belgique, avec enlèvement et livraison de votre véhicule à domicile, et passage prioritaire chez nos partenaires.': L(

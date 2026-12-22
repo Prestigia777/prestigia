@@ -2,6 +2,7 @@
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
   // ----- Textes Google raccourcis (22/11/2026) -----
+  'Sport, salons, art, festivals, galas et marchés de Noël : un transfert privé pensé pour chaque grand rendez-vous.': L('Sport, beurzen, kunst, festivals, gala\'s en kerstmarkten: een privétransfer op maat van elk groot evenement.', 'Sport, trade fairs, art, festivals, galas and Christmas markets: a private transfer designed for every major event.', 'Sport, Messen, Kunst, Festivals, Galas und Weihnachtsmärkte: ein Privattransfer für jedes große Ereignis.'),
   'Transferts privés Prestigia pour les grands événements de Belgique et d\'Europe : sport, salons, art, festivals, concerts et galas.': L('Privétransfers van Prestigia naar de grote evenementen in België en Europa: sport, beurzen, kunst, festivals, concerten en gala\'s.', 'Prestigia private transfers to major events in Belgium and Europe: sport, trade fairs, art, festivals, concerts and galas.', 'Privattransfers von Prestigia zu großen Events in Belgien und Europa: Sport, Messen, Kunst, Festivals, Konzerte und Galas.'),
   'Événements | Chauffeur privé PRESTIGIA': L('Evenementen | Privéchauffeur PRESTIGIA', 'Events | Private Chauffeur PRESTIGIA', 'Veranstaltungen | Privatchauffeur PRESTIGIA'),
   'Prestigia vous accompagne pour les grands événements de Belgique et d\'Europe : sport, salons, art, festivals, concerts et galas prestige — transferts privés dédiés.': L(

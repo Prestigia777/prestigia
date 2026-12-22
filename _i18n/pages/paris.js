@@ -1,6 +1,7 @@
 /* paris.html (+ textes communs aux 5 pages de villes) */
 const L = (nl, en, de) => ({ nl, en, de });
 module.exports = { seg: {
+  'Bruxelles–Paris en porte-à-porte, sans gare ni aéroport.': L('Brussel–Parijs van deur tot deur, zonder station of luchthaven.', 'Brussels–Paris door to door, with no station or airport.', 'Brüssel–Paris von Tür zu Tür, ohne Bahnhof oder Flughafen.'),
   'Chauffeur Privé Bruxelles → Paris | PRESTIGIA': L('Privéchauffeur Brussel → Parijs | PRESTIGIA', 'Private Chauffeur Brussels → Paris | PRESTIGIA', 'Privatchauffeur Brüssel → Paris | PRESTIGIA'),
   'Transfert privé Bruxelles-Paris avec Prestigia : prix fixe, prise en charge porte-à-porte, chauffeur bilingue. Idéal pour affaires, shopping ou événements.': L(
     'Privétransfer Brussel-Parijs met Prestigia: vaste prijs, van deur tot deur, tweetalige chauffeur. Ideaal voor zaken, shopping of evenementen.',

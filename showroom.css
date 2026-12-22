@@ -1172,3 +1172,149 @@
 .showroom .fleet-marquee-card:hover img[src*="images/flotte-"]{filter:contrast(1.05) brightness(0.8)}
 .showroom .fleet-marquee-card:has(img[src*="images/flotte-"]) .fleet-marquee-content{background:linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 22%, rgba(0,0,0,0) 40%)}
 @media(max-width:680px){.showroom .fleet-marquee-card:has(img[src*="images/flotte-"]){flex:0 0 300px;height:225px}}
+
+
+/* En-tête du tour de Bruges (22/12/2026) : canal, bateau, pont de pierre et maisons
+   en plein jour, cadré sur le canal et le bateau. */
+.showroom .page-hero-media[src*="tour-bruges-canal"]{object-position:center 88%}
+
+/* Téléphone (22/12/2026) : espaces plus serrés entre les sections et sous les titres,
+   pour éviter les grands vides entre les informations. */
+@media(max-width:680px){
+  .showroom .section{padding:44px 0}
+  .showroom .section-head{margin-bottom:30px}
+  .showroom .section-head .eyebrow + h2{margin-top:12px}
+  .showroom main > section.section[style*="padding-top:0"]{padding-top:44px !important}
+  .showroom .cta-band{margin-bottom:44px;padding:40px 20px}
+  .showroom .essentials-band--end{padding:36px 0 40px}
+  .showroom .essentials-label{margin-bottom:22px}
+  .showroom .pillars-grid{gap:12px}
+  .showroom .pillar{padding:24px 22px}
+  .showroom .contact-cards{gap:12px}
+  .showroom :is(.contact-card, .side-card){padding:22px}
+}
+
+/* Accueil, engagements sous « Une exigence d'excellence » (22/12/2026) :
+   sur téléphone, 2 par 2 au lieu d'une seule colonne. */
+@media(max-width:600px){
+  .showroom .commitments{grid-template-columns:repeat(2,1fr)}
+  .showroom .commitment{padding:18px 12px;flex-direction:column;align-items:flex-start;gap:6px}
+  .showroom .commitment + .commitment{border-top:none}
+  .showroom .commitment:nth-child(even){border-left:1px solid var(--line)}
+  .showroom .commitment:nth-child(n+3){border-top:1px solid var(--line)}
+  .showroom .commitment p{flex-basis:auto;padding-left:0}
+}
+
+/* Photos verticales des événements Brafa et Red Cross Ball (22/12/2026) :
+   cadrées sur les tableaux (Brafa) et sur le couple de danseurs (Red Cross Ball). */
+.showroom img[src*="pexels-photo-14595876"]{object-position:62% 70%}
+.showroom img[src*="pexels-photo-34618349"]{object-position:68% 30%}
+
+/* Accueil, section Événements (22/12/2026) : les cartes Brafa et Red Cross Ball
+   prennent la même hauteur que Tomorrowland (ordinateur et téléphone). La section
+   « Vos destinations », qui utilise la même grille, ne change pas. */
+@media(min-width:681px){
+  .showroom section.events .dest-grid{grid-template-rows:1fr 1fr;height:600px}
+  .showroom section.events .dest-right-bottom{grid-template-columns:1fr 1fr .8fr}
+}
+@media(max-width:680px){
+  .showroom section.events .dest-right-bottom .dest-card{height:200px}
+  .showroom section.events .dest-right-bottom .dest-card:last-child{height:auto;min-height:130px}
+}
+
+/* Accueil (22/12/2026) : barre de recherche descendue en bas du premier écran, sous la
+   calandre, pour mieux voir la voiture derrière. */
+.showroom .hero-card{display:flex;flex-direction:column}
+.showroom .hero-card > .hero-text{flex:1;display:flex;flex-direction:column;align-items:center;width:100%}
+.showroom .hero-card > .hero-text > .hero-search{margin-top:auto;width:100%}
+/* la barre étant en bas de l'écran, les suggestions s'ouvrent au-dessus */
+.showroom .hero-card .hero-search-panel{top:auto;bottom:calc(100% + 10px);max-height:min(60vh, 420px);overflow-y:auto;box-shadow:0 -12px 40px rgba(0,0,0,0.14)}
+
+/* Accueil (22/12/2026) : le premier écran occupe toute la hauteur réelle de l'écran,
+   y compris sous les barres flottantes de Safari sur iPhone (100lvh), pour que la section
+   suivante ne dépasse pas avant de défiler. La barre de recherche reste au-dessus de ces
+   barres : la différence 100lvh − 100svh est ajoutée en marge basse. */
+@supports (height:100lvh){
+  .showroom .hero-card{min-height:100lvh}
+  @media(max-width:680px){
+    .showroom .hero-card{padding-bottom:calc(28px + 100lvh - 100svh)}
+  }
+  @media(min-width:681px){
+    .showroom .hero-card{padding-bottom:calc(40px + 100lvh - 100svh)}
+  }
+}
+
+/* Transfert aéroport & gare, photo de la gare d'Anvers (22/12/2026) : sur téléphone,
+   cadre presque carré (hauteur fixe, compatible avec tous les iPhone) pour voir
+   l'horloge et le train en entier. */
+@media(max-width:680px){
+  .showroom .content-grid-media:has(img[src*="gare_antwerpen"]){min-height:min(90vw, 420px)}
+}
+
+/* Mise à disposition, photo de la Classe S devant le mur de briques (22/12/2026) :
+   photo verticale ; sur téléphone, cadre plus haut pour voir tout l'avant de la voiture. */
+@media(max-width:680px){
+  .showroom .content-grid-media:has(img[src*="s-mise-a-dispo"]){min-height:330px}
+}
+
+/* En-tête Tourisme de mémoire (22/12/2026) : cimetière militaire belge, cadré sur les
+   rangées de tombes et le drapeau. */
+.showroom .page-hero-media[src*="tour-memoire-cimetiere"]{object-position:center 62%}
+
+/* Tourisme de mémoire, bannières des régions (22/12/2026) : un peu plus hautes pour mieux
+   voir les photos (ordinateur 320 px au lieu de 240, téléphone 230 px au lieu de 170). */
+.showroom .region-banner{height:320px}
+@media(max-width:680px){.showroom .region-banner{height:230px}}
+
+/* Espace entreprises et Espace agences de voyage, téléphone (22/12/2026) : page plus courte.
+   - les cartes (« Simple pour vous… », « … en quatre temps ») deviennent une bande
+     qu'on fait glisser sur le côté, au lieu d'être empilées ;
+   - les chiffres (24h/7j, etc.) côte à côte, sur tout le site. */
+@media(max-width:680px){
+  .showroom :is(.page-entreprises, .page-agences) .pillars-grid{
+    display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
+    margin:0 -10px;padding:0 10px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .showroom :is(.page-entreprises, .page-agences) .pillars-grid::-webkit-scrollbar{display:none}
+  .showroom :is(.page-entreprises, .page-agences) .pillar{flex:0 0 78%;scroll-snap-align:start}
+  .showroom .stats-row{grid-template-columns:1fr 1fr;gap:12px}
+  .showroom .stat{padding:22px 12px}
+}
+
+.showroom .pro-contact-direct .btn{gap:0}
+.showroom .pro-tel-num{white-space:pre}
+/* Formulaire « compte entreprise / agence », téléphone (22/12/2026) : Appeler, WhatsApp et
+   E-mail sur une seule ligne (le numéro n'est affiché que sur ordinateur), formulaire plus compact. */
+@media(max-width:680px){
+  .showroom .pro-contact-direct{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .showroom .pro-contact-direct .btn{padding:12px 6px;font-size:13px;justify-content:center;text-align:center;white-space:nowrap}
+  .showroom .pro-tel-num{display:none}
+  .showroom .pro-contact-intro > p{margin-bottom:16px;font-size:14px}
+  .showroom .pro-contact-form{padding:16px;gap:10px}
+  .showroom .pro-contact-form .form-field{gap:4px}
+  .showroom .pro-contact-form .form-field :is(input, textarea){padding:10px 12px}
+  .showroom .pro-contact-form textarea{min-height:64px}
+  .showroom .pro-contact-form .pro-contact-note{font-size:12px}
+}
+
+/* Pied de page, téléphone (22/12/2026) : plus compact. Navigation et contact côte à côte,
+   présentation et réseaux sociaux sur toute la largeur, marges réduites ; les liens gardent
+   une zone tactile confortable. */
+@media(max-width:680px){
+  .showroom footer{padding-top:40px}
+  .showroom .footer-grid{grid-template-columns:1fr 1fr;gap:26px 18px;padding-bottom:26px}
+  .showroom .footer-grid > .footer-brand{grid-column:1 / -1}
+  .showroom .footer-grid > .footer-col:last-child{grid-column:1 / -1}
+  .showroom .footer-brand img{margin-bottom:12px}
+  .showroom .footer-col h3{margin-bottom:10px}
+  .showroom .footer-col a{padding:6px 0;margin-bottom:2px}
+  .showroom .footer-bottom{padding:16px 0;gap:6px}
+}
+
+/* Points sous les bandes de cartes à faire glisser (téléphone, 22/12/2026) */
+.showroom .swipe-dots{display:none}
+@media(max-width:680px){
+  .showroom .swipe-dots{display:flex;justify-content:center;gap:8px;margin:14px 0 4px}
+  .showroom .swipe-dots span{width:8px;height:8px;border-radius:50%;background:#CFCFCF;transition:background .2s ease, width .2s ease;cursor:pointer}
+  .showroom .swipe-dots span.on{background:var(--accent);width:22px;border-radius:4px}
+}

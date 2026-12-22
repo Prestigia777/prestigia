@@ -15,14 +15,14 @@
 <meta property="og:description" content="Reisebüros: Prestigia betreut Ihre Reisenden in Belgien und den Nachbarländern, in kleinen und großen Gruppen. Alles auf Rechnung an das Reisebüro, Echtzeit-Verfolgung, volle Transparenz.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://prestigia.vip/de/espace-agences-de-voyage">
-<meta property="og:image" content="https://prestigia.vip/images/og/mise-a-disposition.jpg">
+<meta property="og:image" content="https://prestigia.vip/images/tour-bruges-canal.webp">
 <link rel="icon" type="image/png" href="../images/logo-prestigia-dark.png">
 <link rel="preconnect" href="https://assets.zyrosite.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=20261111-showroom">
-<link rel="stylesheet" href="../showroom.css?v=20261221-globe2">
+<link rel="stylesheet" href="../showroom.css?v=20261222-agences">
 </head>
 <body class="showroom">
 
@@ -106,19 +106,26 @@
   </div>
 </div>
 
-<main>
+<main class="page-agences">
 
   <!-- PREMIER ÉCRAN : bannière + première section (hauteur de la fenêtre, plafonnée à 1100 px) -->
   <div class="fold">
 
   <!-- PAGE HERO -->
   <section class="page-hero">
-    <img class="page-hero-media" src="../images/opt/mad.photo.webp" style="object-position:center 55%" alt="Prestigia-Flotte und Chauffeure in Uniform, bereit für eine Reisegruppe" loading="eager" fetchpriority="high">
+    <img class="page-hero-media" src="../images/tour-bruges-canal.webp" style="object-position:center 85%" alt="Boot auf einem Kanal in Brügge, zwischen Steinbrücke, alten Häusern und Belfried" loading="eager" fetchpriority="high">
     <div class="page-hero-overlay"></div>
     <div class="wrap page-hero-inner">
       <div class="eyebrow">Privatchauffeur</div>
       <h1>Für Reisebüros</h1>
-      <p class="lead">Transfers, Aktivitäten, Touren und Besichtigungen, Unterkunft: Prestigia betreut Ihre Reisenden in Belgien und den Nachbarländern, in kleinen wie großen Gruppen. Alles wird dem Reisebüro in Rechnung gestellt, in Echtzeit verfolgt und ist vollkommen transparent.</p>
+      <p class="lead">Transfers, Touren und Besichtigungen für Ihre Reisenden: Alles wird der Agentur in Rechnung gestellt und in Echtzeit verfolgt.</p>
+    </div>
+  </section>
+
+  <!-- INTRODUCTION (texte détaillé, sorti de l'en-tête) -->
+  <section class="section page-intro">
+    <div class="wrap">
+      <p class="page-intro-text">Transfers, Aktivitäten, Touren und Besichtigungen, Unterkunft: Prestigia betreut Ihre Reisenden in Belgien und den Nachbarländern, in kleinen wie großen Gruppen. Alles wird dem Reisebüro in Rechnung gestellt, in Echtzeit verfolgt und ist vollkommen transparent.</p>
     </div>
   </section>
 
@@ -162,7 +169,7 @@
           <h2>Gestalten wir gemeinsam den Aufenthalt Ihrer Kunden</h2>
           <p>Anfragen von Reisebüros werden vorrangig bearbeitet. Wenige Worte genügen: Wir melden uns per E-Mail oder Telefon. Sie können uns auch direkt erreichen.</p>
           <div class="pro-contact-direct">
-            <a href="tel:+32470091715" class="btn">Anrufen · +32 4 70 09 17 15</a>
+            <a href="tel:+32470091715" class="btn">Anrufen<span class="pro-tel-num"> · +32 4 70 09 17 15</span></a>
             <a href="https://wa.me/32470091715?text=Bonjour%20Prestigia%2C%20demande%20professionnelle%20%28agence%20de%20voyage%29%20%3A%20" class="btn btn-ghost" target="_blank" rel="noopener">WhatsApp</a>
             <a href="mailto:info@prestigia.vip?subject=%5BPriorit%C3%A4t%5D%20Gesch%C3%A4ftsanfrage%20%E2%80%94%20Reiseb%C3%BCro" class="btn btn-ghost">E-Mail</a>
           </div>
@@ -337,5 +344,36 @@ document.getElementById('proForm').addEventListener('submit', function(e){
 });
 </script>
 
+<script>
+/* Téléphone : points sous chaque bande de cartes à faire glisser (Espace entreprises, Espace agences de voyage). */
+(function(){
+  var mq = window.matchMedia('(max-width:680px)');
+  document.querySelectorAll('.page-entreprises .pillars-grid, .page-agences .pillars-grid').forEach(function(grid){
+    var cards = grid.querySelectorAll('.pillar');
+    if (cards.length < 2) return;
+    var dots = document.createElement('div');
+    dots.className = 'swipe-dots';
+    dots.setAttribute('aria-hidden', 'true');
+    cards.forEach(function(c, i){
+      var d = document.createElement('span');
+      if (i === 0) d.className = 'on';
+      d.addEventListener('click', function(){ grid.scrollTo({left: c.offsetLeft - grid.offsetLeft - 10, behavior: 'smooth'}); });
+      dots.appendChild(d);
+    });
+    grid.parentNode.insertBefore(dots, grid.nextSibling);
+    function update(){
+      if (!mq.matches) return;
+      var best = 0, bestDist = Infinity;
+      cards.forEach(function(c, i){
+        var dist = Math.abs(c.getBoundingClientRect().left - grid.getBoundingClientRect().left);
+        if (dist < bestDist){ bestDist = dist; best = i; }
+      });
+      if (grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4) best = cards.length - 1;
+      dots.querySelectorAll('span').forEach(function(d, i){ d.className = i === best ? 'on' : ''; });
+    }
+    grid.addEventListener('scroll', function(){ window.requestAnimationFrame(update); }, {passive:true});
+  });
+})();
+</script>
 </body>
 </html>

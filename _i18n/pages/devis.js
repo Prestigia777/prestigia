@@ -90,6 +90,7 @@ module.exports = {
       'Aanvragen via dit formulier krijgen binnen 2 uur een antwoord. Voor een dringende aanvraag belt u ons best rechtstreeks.',
       'Requests sent via this form receive a reply within 2 hours. For an urgent request, please call us directly.',
       'Anfragen über dieses Formular werden innerhalb von 2 Stunden beantwortet. Bei dringenden Anfragen rufen Sie uns bitte direkt an.'),
+    'Appeler': L('Bellen', 'Call', 'Anrufen'),
     'Appeler · +32 4 70 09 17 15': L('Bellen · +32 4 70 09 17 15', 'Call · +32 4 70 09 17 15', 'Anrufen · +32 4 70 09 17 15'),
     'Prix fixe garanti': L('Gegarandeerde vaste prijs', 'Guaranteed fixed price', 'Garantierter Festpreis'),
     'Le prix convenu au devis ne change pas, quel que soit le trafic.': L(
