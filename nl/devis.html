@@ -15,14 +15,14 @@
 <meta property="og:description" content="Vraag uw offerte aan bij Prestigia — transfer, chauffeur ter beschikking of maatwerk, in België en Europa.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://prestigia.vip/nl/devis">
-<meta property="og:image" content="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200,fit=crop/AR01jOEGPpI5k0KP/whatsapp-image-2026-03-07-at-18.00.28-ZdMFD6sVjMdl16dB.jpeg">
+<meta property="og:image" content="https://prestigia.vip/images/og/accueil.jpg">
 <link rel="icon" type="image/png" href="../images/logo-prestigia-dark.png">
 <link rel="preconnect" href="https://assets.zyrosite.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=20261111-showroom">
-<link rel="stylesheet" href="../showroom.css?v=20261222-agences">
+<link rel="stylesheet" href="../showroom.css?v=20261222-coins">
 <style>
   /* ---------- DEVIS FORM ---------- */
   .form-band{padding:170px 0 110px}
@@ -178,10 +178,16 @@
       </div>
 
       <div class="quote-layout">
-        <!-- ⚠️ Formulaire statique (pas de serveur) : à la validation, un e-mail pré-rempli s'ouvre vers info@prestigia.vip.
+        <!-- Formulaire envoyé directement (Netlify Forms, js/envoi-formulaire.js), puis page merci.html ;
+             si l'envoi échoue, repli sur un e-mail pré-rempli vers info@prestigia.vip.
              Les champs "Départ" et "Arrivée" sont prévus pour Google Maps Places Autocomplete (clé API existante,
              restreinte à prestigia.vip, mentionnée dans le brief) — non branchée ici faute de clé fournie. -->
-        <form class="quote-form" id="quoteForm">
+        <form class="quote-form" id="quoteForm" name="devis" method="POST" action="merci.html?type=devis" data-netlify="true" netlify-honeypot="bot-field">
+          <!-- Envoi direct : nom du formulaire pour Netlify, objet et récapitulatif de l'e-mail reçu, piège à robots -->
+          <input type="hidden" name="form-name" value="devis">
+          <input type="hidden" name="subject" value="">
+          <input type="hidden" name="recapitulatif" value="">
+          <input type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
           <!-- Arrivée depuis une page de tour (devis.html?service=tour&ville=…) : récapitulatif à la place du menu -->
           <div class="tour-recap" id="tourRecap" hidden>
             <p>Uw aanvraag: <strong id="tourRecapText"></strong></p>
@@ -302,13 +308,13 @@
           </div>
           <p class="form-required-note"><span aria-hidden="true">*</span> verplichte velden</p>
           <button type="submit" class="btn">Mijn aanvraag versturen</button>
-          <p class="form-note">Wanneer u dit formulier verstuurt, opent uw mailprogramma een vooraf ingevulde e-mail aan info@prestigia.vip. Wij antwoorden binnen 2 uur. Voor een dringende aanvraag belt u ons best rechtstreeks.</p>
+          <p class="form-note">Antwoord binnen 3 uur, per e-mail of WhatsApp. Voor een dringende aanvraag: stuur ons een WhatsApp-bericht, antwoord binnen het uur.</p>
         </form>
 
         <div class="quote-side">
           <div class="side-card">
             <h2>Een dringende aanvraag?</h2>
-            <p>Aanvragen via dit formulier krijgen binnen 2 uur een antwoord. Voor een dringende aanvraag belt u ons best rechtstreeks.</p>
+            <p>Aanvragen via dit formulier krijgen binnen 3 uur een antwoord. Voor een dringende aanvraag: stuur ons een WhatsApp-bericht, antwoord binnen het uur.</p>
             <a href="tel:+32470091715" class="contact-line">Bellen · +32 4 70 09 17 15</a>
             <a href="https://wa.me/32470091715" class="contact-line" target="_blank" rel="noopener">WhatsApp</a>
             <a href="mailto:info@prestigia.vip" class="contact-line">info@prestigia.vip</a>
@@ -342,6 +348,7 @@
         <a href="evenements.html">Evenementen</a>
         <a href="devis.html">Offerte</a>
         <a href="contact.html">Contact</a>
+        <a href="devenir-partenaire.html">Partner worden</a>
       </div>
 
       <div class="footer-col">
@@ -385,6 +392,7 @@
 </footer>
 
 <script src="../js/scroll-progress.js?v=20261118-langues"></script>
+<script src="../js/envoi-formulaire.js?v=20261223"></script>
 <script src="../script.js?v=20261221-motorshow"></script>
 <script>
   // Formulaire de devis adaptatif : les champs, libellés et champs obligatoires dépendent du service choisi (PROFILS).
@@ -550,7 +558,7 @@
       }
     });
 
-    // ---------- Envoi : e-mail pré-rempli avec les seuls champs affichés ----------
+    // ---------- Envoi (js/envoi-formulaire.js) : récapitulatif avec les seuls champs affichés ----------
     f.addEventListener('submit', function(e){
       e.preventDefault();
       var subject, body;
@@ -572,7 +580,7 @@
         subject = 'Offerteaanvraag — ' + choix(f.service) + (f.company.value.trim() ? ' — ' + f.company.value.trim() : '');
         body = lignes.join('\n');
       }
-      window.location.href = 'mailto:info@prestigia.vip?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      prestigiaEnvoyer(f, subject, body);
     });
   })();
 </script>

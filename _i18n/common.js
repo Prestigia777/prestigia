@@ -43,6 +43,7 @@ module.exports = { seg: {
     en: 'Private chauffeur and premium limousine service in Brussels, operating across Europe.',
     de: 'Privatchauffeur und Premium-Limousinenservice in Brüssel, europaweit im Einsatz.' },
   'Navigation': { nl: 'Navigatie', en: 'Navigation', de: 'Navigation' },
+  'Devenir partenaire': { nl: 'Partner worden', en: 'Become a partner', de: 'Partner werden' },
   'Nous contacter': { nl: 'Contacteer ons', en: 'Get in touch', de: 'Kontakt aufnehmen' },
   'Email': { nl: 'E-mail', en: 'Email', de: 'E-Mail' },
   'WhatsApp / Téléphone': { nl: 'WhatsApp / Telefoon', en: 'WhatsApp / Phone', de: 'WhatsApp / Telefon' },

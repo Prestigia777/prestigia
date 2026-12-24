@@ -26,6 +26,15 @@ module.exports = {
     opt('Plusieurs prestations / à définir', 'Meerdere diensten / te bepalen', 'Several services / to be defined', 'Mehrere Leistungen / noch offen')
   ],
   seg: {
+    // ----- Délai de réponse et envoi direct (23/12/2026) -----
+    'Réponse sous 3 heures, par e-mail ou WhatsApp. Pour une demande urgente, écrivez-nous sur WhatsApp : réponse dans l\'heure.': L(
+      'Antwoord binnen 3 uur, per e-mail of WhatsApp. Voor een dringende aanvraag: stuur ons een WhatsApp-bericht, antwoord binnen het uur.',
+      'Reply within 3 hours, by email or WhatsApp. For an urgent request, message us on WhatsApp: reply within the hour.',
+      'Antwort innerhalb von 3 Stunden, per E-Mail oder WhatsApp. Für eine dringende Anfrage schreiben Sie uns auf WhatsApp: Antwort innerhalb einer Stunde.'),
+    'Les demandes envoyées par ce formulaire reçoivent une réponse sous 3 heures. Pour une demande urgente, écrivez-nous sur WhatsApp : réponse dans l\'heure.': L(
+      'Aanvragen via dit formulier krijgen binnen 3 uur een antwoord. Voor een dringende aanvraag: stuur ons een WhatsApp-bericht, antwoord binnen het uur.',
+      'Requests sent through this form receive a reply within 3 hours. For an urgent request, message us on WhatsApp: reply within the hour.',
+      'Anfragen über dieses Formular erhalten innerhalb von 3 Stunden eine Antwort. Für eine dringende Anfrage schreiben Sie uns auf WhatsApp: Antwort innerhalb einer Stunde.'),
   // ----- Textes Google raccourcis (22/11/2026) -----
   'Demandez votre devis pour un transfert privé, une mise à disposition ou un service sur mesure avec Prestigia. Réponse rapide, prix fixe.': L('Vraag uw offerte aan voor een privétransfer, een chauffeur ter beschikking of maatwerk met Prestigia. Snel antwoord, vaste prijs.', 'Request your quote for a private transfer, a chauffeur by the hour or a bespoke service with Prestigia. Quick reply, fixed price.', 'Fordern Sie Ihr Angebot für einen Privattransfer, einen Chauffeur auf Stundenbasis oder einen Maßservice an. Schnelle Antwort, Festpreis.'),
     'Devis Chauffeur Privé | PRESTIGIA': L('Offerte privéchauffeur | PRESTIGIA', 'Get a Quote | Private Chauffeur PRESTIGIA', 'Angebot Privatchauffeur | PRESTIGIA'),

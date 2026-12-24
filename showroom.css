@@ -1226,9 +1226,13 @@
    calandre, pour mieux voir la voiture derrière. */
 .showroom .hero-card{display:flex;flex-direction:column}
 .showroom .hero-card > .hero-text{flex:1;display:flex;flex-direction:column;align-items:center;width:100%}
-.showroom .hero-card > .hero-text > .hero-search{margin-top:auto;width:100%}
-/* la barre étant en bas de l'écran, les suggestions s'ouvrent au-dessus */
-.showroom .hero-card .hero-search-panel{top:auto;bottom:calc(100% + 10px);max-height:min(60vh, 420px);overflow-y:auto;box-shadow:0 -12px 40px rgba(0,0,0,0.14)}
+/* (22/12/2026) seulement sur mobile : sur ordinateur, la barre reste sous le texte */
+.showroom .hero-card > .hero-text > .hero-search{width:100%}
+@media(max-width:680px){
+  .showroom .hero-card > .hero-text > .hero-search{margin-top:auto;width:100%}
+  /* la barre étant en bas de l'écran, les suggestions s'ouvrent au-dessus */
+  .showroom .hero-card .hero-search-panel{top:auto;bottom:calc(100% + 10px);max-height:min(60vh, 420px);overflow-y:auto;box-shadow:0 -12px 40px rgba(0,0,0,0.14)}
+}
 
 /* Accueil (22/12/2026) : le premier écran occupe toute la hauteur réelle de l'écran,
    y compris sous les barres flottantes de Safari sur iPhone (100lvh), pour que la section
@@ -1271,12 +1275,12 @@
      qu'on fait glisser sur le côté, au lieu d'être empilées ;
    - les chiffres (24h/7j, etc.) côte à côte, sur tout le site. */
 @media(max-width:680px){
-  .showroom :is(.page-entreprises, .page-agences) .pillars-grid{
+  .showroom :is(.page-entreprises, .page-agences, .page-partenaires) .pillars-grid{
     display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
     margin:0 -10px;padding:0 10px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
   }
-  .showroom :is(.page-entreprises, .page-agences) .pillars-grid::-webkit-scrollbar{display:none}
-  .showroom :is(.page-entreprises, .page-agences) .pillar{flex:0 0 78%;scroll-snap-align:start}
+  .showroom :is(.page-entreprises, .page-agences, .page-partenaires) .pillars-grid::-webkit-scrollbar{display:none}
+  .showroom :is(.page-entreprises, .page-agences, .page-partenaires) .pillar{flex:0 0 78%;scroll-snap-align:start}
   .showroom .stats-row{grid-template-columns:1fr 1fr;gap:12px}
   .showroom .stat{padding:22px 12px}
 }
@@ -1317,4 +1321,46 @@
   .showroom .swipe-dots{display:flex;justify-content:center;gap:8px;margin:14px 0 4px}
   .showroom .swipe-dots span{width:8px;height:8px;border-radius:50%;background:#CFCFCF;transition:background .2s ease, width .2s ease;cursor:pointer}
   .showroom .swipe-dots span.on{background:var(--accent);width:22px;border-radius:4px}
+}
+
+/* Devenir partenaire (22/12/2026) : une liste déroulante aux options longues ne doit pas élargir le formulaire sur mobile */
+.showroom .pro-contact-grid > *{min-width:0}
+.showroom .pro-contact-form select{width:100%;min-width:0}
+
+/* En-tête de la page Devenir partenaire (22/12/2026) : poignée de main dézoomée sur ordinateur
+   (60 % de la largeur, bords en fondu) sur un fond fait de la même photo floutée. Sur téléphone, elle remplit le cadre. */
+.showroom .page-hero-media[src*="partenaire-poignee-de-main"]{
+  left:20%;width:60%;object-fit:cover;object-position:center 50% !important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+}
+.showroom .page-hero:has(.page-hero-media[src*="partenaire-poignee-de-main"])::before{
+  content:"";position:absolute;inset:-40px;z-index:0;
+  background:url("images/partenaire-poignee-de-main.webp") center/cover no-repeat;
+  filter:blur(28px) brightness(0.7);
+}
+@media(max-width:680px){.showroom .page-hero-media[src*="partenaire-poignee-de-main"]{left:0;width:100%;-webkit-mask-image:none;mask-image:none;object-position:center 55% !important}}
+
+/* Bannières des pages intérieures (22/12/2026) : même hauteur sur tout le site, quel que soit le texte
+   (340 px sur ordinateur, 360 px sur téléphone), texte centré verticalement. Largeur et coins inchangés. */
+.showroom .page-hero,
+.showroom .fold > .page-hero{height:340px;min-height:340px;flex:none}
+.showroom .page-hero .page-hero-inner,
+.showroom .fold .page-hero .page-hero-inner{padding-top:20px;padding-bottom:20px}
+@media(max-width:680px){
+  .showroom .page-hero,
+  .showroom .fold > .page-hero{height:360px;min-height:360px}
+  /* fil d'Ariane sur une seule ligne : la dernière étape est coupée par « … » si besoin */
+  .showroom .page-hero .breadcrumb{flex-wrap:nowrap;max-width:100%;overflow:hidden;white-space:nowrap}
+  .showroom .page-hero .breadcrumb > *{flex-shrink:0}
+  .showroom .page-hero .breadcrumb .current{flex-shrink:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+}
+
+/* Safari (22/12/2026) : Safari ne rogne pas toujours les coins arrondis quand l'image à l'intérieur a un filtre,
+   un masque ou un zoom (transform) : les coins apparaissaient carrés. Le masque ci-dessous force le rognage
+   arrondi sur tous les blocs photo arrondis du site (sans effet visible dans les autres navigateurs). */
+.showroom :is(.page-hero, .hero-card, .bento-card, .event-featured, .content-grid-media, .itin-map,
+  .photo-card, .fleet-marquee-card, .event-card, .dest-card, .region-banner, .fleet-card a){
+  -webkit-mask-image:-webkit-radial-gradient(white, black);
+  isolation:isolate;
 }

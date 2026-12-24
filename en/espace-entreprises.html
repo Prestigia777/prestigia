@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=20261111-showroom">
-<link rel="stylesheet" href="../showroom.css?v=20261222-agences">
+<link rel="stylesheet" href="../showroom.css?v=20261222-coins">
 </head>
 <body class="showroom">
 
@@ -167,8 +167,13 @@
             <a href="mailto:info@prestigia.vip?subject=%5BPriority%5D%20Business%20request%20%E2%80%94%20Company" class="btn btn-ghost">Email</a>
           </div>
         </div>
-        <!-- Formulaire statique (pas de serveur) : à l'envoi, un e-mail pré-rempli « [Prioritaire] » s'ouvre vers info@prestigia.vip -->
-        <form class="pro-contact-form" id="proForm" data-profil="Company">
+        <!-- Formulaire envoyé directement (Netlify Forms, js/envoi-formulaire.js), puis page merci.html ; repli : e-mail pré-rempli « [Prioritaire] » vers info@prestigia.vip -->
+        <form class="pro-contact-form" id="proForm" data-profil="Company" name="contact-pro" method="POST" action="merci.html?type=pro" data-netlify="true" netlify-honeypot="bot-field">
+          <!-- Envoi direct : nom du formulaire pour Netlify, objet et récapitulatif de l'e-mail reçu, piège à robots -->
+          <input type="hidden" name="form-name" value="contact-pro">
+          <input type="hidden" name="subject" value="">
+          <input type="hidden" name="recapitulatif" value="">
+          <input type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
           <div class="form-field">
             <label for="pro-societe">Company</label>
             <input type="text" id="pro-societe" name="societe" autocomplete="organization" required>
@@ -186,7 +191,7 @@
             <textarea id="pro-demande" name="demande" rows="3" placeholder="E.g. regular airport transfers for our clients, a seminar in March…" required></textarea>
           </div>
           <button type="submit" class="btn">Send my priority request</button>
-          <p class="pro-contact-note">Your email application opens with the request pre-filled: all that's left is to send it.</p>
+          <p class="pro-contact-note">Reply within 3 hours, by email or WhatsApp. For an urgent request, message us on WhatsApp: reply within the hour.</p>
         </form>
       </div>
     </div>
@@ -278,6 +283,7 @@
         <a href="evenements.html">Events</a>
         <a href="devis.html">Get a quote</a>
         <a href="contact.html">Contact</a>
+        <a href="devenir-partenaire.html">Become a partner</a>
       </div>
 
       <div class="footer-col">
@@ -321,9 +327,10 @@
 </footer>
 
 <script src="../js/scroll-progress.js?v=20261118-langues"></script>
+<script src="../js/envoi-formulaire.js?v=20261223"></script>
 <script src="../script.js?v=20261221-motorshow"></script>
 <script>
-/* Contact professionnel prioritaire : prépare un e-mail « [Prioritaire] » vers info@prestigia.vip */
+/* Contact professionnel prioritaire : demande « [Prioritaire] » envoyée à info@prestigia.vip (js/envoi-formulaire.js) */
 document.getElementById('proForm').addEventListener('submit', function(e){
   e.preventDefault();
   var f = e.target, profil = f.dataset.profil;
@@ -333,7 +340,7 @@ document.getElementById('proForm').addEventListener('submit', function(e){
     'Name: ' + f.nom.value + '\n' +
     'Phone / email: ' + f.contact.value + '\n\n' +
     'Request:\n' + f.demande.value;
-  window.location.href = 'mailto:info@prestigia.vip?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  prestigiaEnvoyer(f, subject, body);
 });
 </script>
 

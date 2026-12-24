@@ -59,6 +59,13 @@ window.PRESTIGIA_SEARCH_INDEX = [
       'clients', 'dossier', 'reisbureau', 'reisagent', 'travel agency', 'travel agent', 'groupe de touristes', 'B2B',
       /* DE */ 'Reisebüro', 'Reiseveranstalter', 'Reisegruppe', 'Gruppenreise'] },
 
+  { title: 'Devenir partenaire', url: 'devenir-partenaire.html',
+    t: { nl: 'Partner worden', en: 'Become a partner', de: 'Partner werden' }, icon: 'globe', boost: 1,
+    keywords: ['devenir partenaire', 'partenaire', 'partenariat', 'réseau', 'rejoindre', 'collaboration', 'sous-traitant',
+      'chauffeur indépendant', 'société de transport', 'hôtel', 'conciergerie', 'candidature',
+      'partner worden', 'samenwerking', 'netwerk', 'become a partner', 'partnership', 'join', 'network', 'affiliate',
+      /* DE */ 'Partner werden', 'Partnerschaft', 'Netzwerk', 'Zusammenarbeit'] },
+
   /* ---------- Événements ---------- */
   { title: 'Événements', url: 'evenements.html',
     t: { nl: 'Evenementen', en: 'Events', de: 'Veranstaltungen' }, icon: 'star', boost: 2,
